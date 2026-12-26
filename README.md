@@ -6,7 +6,7 @@ Windows app by [Excess Pro Net LLC](https://excesspronet.com) that turns a depth
 
 ## Download
 
-**[Latest release](https://github.com/alfonsitosenx/prorelief-studio/releases/latest)** — `ProReliefStudio-4.1.6-Setup.exe` (219 MB)
+**[Latest release](https://github.com/alfonsitosenx/prorelief-studio/releases/latest)** — `ProReliefStudio-4.1.7-Setup.exe` (219 MB)
 
 Everything needed to build relief meshes is inside the installer. Nothing downloads on first run, and the relief engines work with no internet connection at all.
 
@@ -23,12 +23,13 @@ Seven relief engines, each suited to different work — round plates and medalli
 
 - Windows 10 or 11, 64-bit
 - 8 GB RAM, about 1.1 GB of disk space (2 GB free recommended)
-- Internet only for licence activation
+- Internet only for licence activation, a licence check about once a week, and the optional AI 3D tab
 
 ## Free and Pro
 
-- **Free:** Direct and Faithful engines, Compact and Lite tolerances, watertight STL export, no watermark, no account
-- **Pro:** the Pyramid, L0, ILS, TGHP and REPS-CW engines, Precision and Standard tolerances, batch folders, AI 3D generation and command-line rendering — see [pricing](https://excesspronet.com/softwares/prorelief-studio/)
+- **7-day trial:** everything that runs on your PC, with unlimited STL files. No key or account. AI 3D generation is not part of the trial
+- **Free, after the trial:** Direct and Faithful engines, Compact and Lite tolerances, 3 watertight STL files a month, no watermark, no account
+- **Pro:** unlimited STL files, the Pyramid, L0, ILS, TGHP and REPS-CW engines, Precision and Standard tolerances, batch folders, AI 3D generation and command-line rendering — see [pricing](https://excesspronet.com/softwares/prorelief-studio/)
 
 ## Links
 
